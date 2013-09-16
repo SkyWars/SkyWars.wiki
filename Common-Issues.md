@@ -23,5 +23,8 @@ If you already think you have java 7, try looking through installed programs (co
 ### The plugin doesn't work / random features glitch
 There is probably an error in the console that you didn't see. 
 
+[Submit a ticket][submitting-a-ticket] with your issue. Explain it fully and explain the situation. 
+
+If you did find any errors, please include them in your ticket.
 
    [submitting-a-ticket]: https://github.com/daboross/SkyWars/wiki/Submitting-a-ticket
