@@ -26,7 +26,7 @@ Those are the steps for basic configuration.
 * [MCStats Statistics](http://mcstats.org/plugin/SkyWars)
 
 ### Plugin Metrics / Statistics
-<center>[- plugin metrics image would be here -](http://api.mcstats.org/signature/SkyWars.png)</center>
+<center>![- plugin metrics image would be here -](http://api.mcstats.org/signature/SkyWars.png)</center>
 
 ### Drawbacks
 Players will loose all items in their inventories when the game starts.
