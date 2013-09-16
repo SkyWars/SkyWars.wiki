@@ -5,7 +5,7 @@ If this solves your problem, then great! If it doesn't continue on to 1).
 Try starting the server with no plugins besides SkyWars.  This is easily done by moving all of the plugin jar files outside of the plugins/ folder.
 If removing all of the plugins works, continue on to step 2.
 
-If that doesn't work, then [submit a ticket](sat)
+If that doesn't work, then [submit a ticket][sat]
 
 ### 2)
 If removing all plugins works, you can use a [binary search](http://en.wikibooks.org/wiki/A-level_Computing/AQA/Problem_Solving,_Programming,_Operating_Systems,_Databases_and_Networking/Programming_Concepts/Binary_search) method to find which plugin is causing the problem. This basically means putting back half the plugins, start the server and see if it works. If it does work than put in half of the remaining plugins, if it doesn't work remove half of the plugins you put in. Repeat this process until you narrow it down to one plugin that removing will stop the issue, and adding will reproduce the issue.
