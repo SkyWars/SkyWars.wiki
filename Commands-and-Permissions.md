@@ -1,4 +1,4 @@
-## Commands
+### Commands
 | Command               | Permission         | Description                                          |
 | :-------------------- | :----------------  | :--------------------------------------------------- |
 | **/sw**               | N/A                | Lists all available SkyWars commands                 |
@@ -11,9 +11,9 @@
 | **/sw** **status**    | skywars.status     | Displays information on the current status           |
 | **/sw** **cancel**    | skywars.cancel     | Force stops a currently running game of the given ID |
 
-## Permissions
+### Permissions
 | Permission        | Defaults to       |
-| :---------------: | :---------------: |
+| :---------------- | :---------------- |
 | skywars.join      | Everyone          |
 | skywars.leave     | Everyone          |
 | skywars.lobby     | Everyone          |
