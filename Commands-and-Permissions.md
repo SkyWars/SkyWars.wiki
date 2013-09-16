@@ -1,6 +1,6 @@
 ## Commands
 | Command               | Permission         | Description                                          |
-| :-------------------: | :---------------:  | :--------------------------------------------------: |
+| :-------------------- | :----------------  | :--------------------------------------------------- |
 | **/sw**               | N/A                | Lists all available SkyWars commands                 |
 | **/sw** **join**      | skywars.join       | Joins the queue for the next game                    |
 | **/sw** **leave**     | skywars.leave      | Removes you from the queue and any arenas you are in |
