@@ -10,10 +10,7 @@
 | **/sw** **version**   | skywars.version    | Displays information about this plugin               |
 | **/sw** **status**    | skywars.status     | Displays information on the current status           |
 | **/sw** **cancel**    | skywars.cancel     | Force stops a currently running game of the given ID |
-| **/sw** **cfgdebug**  | skywars.cfgdebug   | Displays debug information to the issuer.            |
-
-`cfgdebug` is pretty much only useful when on console, or with the -p parameter.
-When used as `/sw cfgdebug -p`, the command automatically pastes the output to a gist and gives you the url.
+| **/sw** **cfgdebug**  | skywars.cfgdebug   | Displays debug information to the issuer. When used as `/sw cfgdebug -p`, the command automatically pastes the output to a gist and gives you the url. |
 
 ### Permissions
 | Permission        | Defaults to       |
@@ -26,3 +23,4 @@ When used as `/sw cfgdebug -p`, the command automatically pastes the output to a
 | skywars.setlobby  | OP Only           |
 | skywars.setportal | OP Only           |
 | skywars.cancel    | OP Only           |
+| skywars.cfgdebug  | OP Only           |
