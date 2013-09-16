@@ -24,6 +24,7 @@ Those are the steps for basic configuration.
 * [Portuguese Tutorial - Ligação para tutorial AbsintoJ feito](http://www.youtube.com/watch?v=hYTq39Iomz0)
 * [Source code](https://github.com/daboross/SkyWars)
 * [MCStats Statistics](http://mcstats.org/plugin/SkyWars)
+* [Dev builds - CI Server](http://ci.aemservers.net/job/SkyWars)
 
 ### Plugin Metrics / Statistics
 <center>![- plugin metrics image would be here -](http://api.mcstats.org/signature/SkyWars.png)</center>
