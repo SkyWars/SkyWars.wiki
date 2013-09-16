@@ -1,10 +1,3 @@
-## SkyWars - Automated arena minigames!
-* Have a map you want to play on your server such as [Skyblock Warriors][pmc-skywars]?
-* Ever wanted to automatically run an *unlimited* number of arenas and different configurations on your server?
-* If so, then SkyWars is for you!
-
-   [pmc-skywars]: http://www.planetminecraft.com/project/skyblock-warriors---4-skyblocks-4-teams-1-winner/
-
 ## Features
 * Automatically create new arenas every time enough people join the queue.
 * Have *as many arenas* going at the same time as you want!
@@ -29,7 +22,6 @@
 * Go to where you want the lobby to be and use `/sw setlobby`. The lobby must be set in order for games to be started.
 Those are the steps for basic configuration.
 
-
 #### Portuguese Tutorial
 [Ligação para tutorial AbsintoJ feito](http://www.youtube.com/watch?v=hYTq39Iomz0)
 
@@ -40,51 +32,23 @@ Those are the steps for basic configuration.
 ### SkyWarsArenaWorld 
 * This world is where all arenas are kept. It holds no data, and can be deleted at any time the server is not running without losing anything.
 
-## Commands
-| Command               | Permission         | Description                                          |
-| :-------------------: | :---------------:  | :--------------------------------------------------: |
-| **/sw**               | N/A                | Lists all available SkyWars commands                 |
-| **/sw** **join**      | skywars.join       | Joins the queue for the next game                    |
-| **/sw** **leave**     | skywars.leave      | Removes you from the queue and any arenas you are in |
-| **/sw** **lobby**     | skywars.lobby      | Teleports you to the lobby location                  | 
-| **/sw** **setlobby**  | skywars.setlobby   | Sets the lobby location                              |
-| **/sw** **setportal** | skywars.setportal  | Sets a new portal at your current location           |
-| **/sw** **version**   | skywars.version    | Displays information about this plugin               |
-| **/sw** **status**    | skywars.status     | Displays information on the current status           |
-| **/sw** **cancel**    | skywars.cancel     | Force stops a currently running game of the given ID |
-
-
-
-## Permissions
-| Permission        | Defaults to       |
-| :---------------: | :---------------: |
-| skywars.join      | Everyone          |
-| skywars.leave     | Everyone          |
-| skywars.lobby     | Everyone          |
-| skywars.version   | Everyone          |
-| skywars.status    | Everyone          |
-| skywars.setlobby  | OP Only           |
-| skywars.setportal | OP Only           |
-| skywars.cancel    | OP Only           |
-</center>
-
-
 ## Source code
 * Source code available at https://github.com/daboross/SkyWars
 
+### [Commands and Permissions](https://github.com/daboross/SkyWars/wiki/Commands-and-Permissions)
 
 ## Plugin Metrics / Statistics
 <center>[![Plugin Metrics](http://api.mcstats.org/signature/SkyWars.png)](http://mcstats.org/plugin/SkyWars)</center>
 #### Note that at the time of writing, this is a bit messed up.
-
 
 ## Drawbacks
 Players will loose all items in their inventories when the game starts.
 
 Requires Java version 7. Will __not__ work with java 6.
 
+## Bugs, Features, and Questions
+We use the github issue tracker for all bugs, features, and questions.
 
-## Bugs, Feature Requests and Questions
-* [The github issue tracker](https://github.com/daboross/SkyWars/issues) is used for all new features and bugs.
-* You can post questions about the plugin there as well!
-* It is a lot easier to keep track of individual issues in the issue tracker than in the comments.
+See [submitting a ticket](submitting-a-ticket)
+
+   [submitting-a-ticket]: https://github.com/daboross/SkyWars/wiki/Submitting-a-ticket
