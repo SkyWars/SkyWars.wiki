@@ -1,5 +1,3 @@
-SkyWars has quite a bit of configuration, and it can be a bit overwhelming without a guide. Here one is!
-
 ### Main config
 This file is located at `plugins/SkyWars/main-config.yml`.
 
