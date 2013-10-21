@@ -41,7 +41,7 @@ This file is located at `plugins/SkyWars/main-config.yml`.
 * possible values: `true`, `false`
 * description: Whether to enable keeping track of points or not. Points will be stored in the `plugins/SkyWars/score.json` file if enabled.
   
-  Note that the only way to use these points is to add them to the chat format. When using a chat formatting plugin such as EssentialsChat, `{SKYWARS.USERSCORE}` will be replaced with the user's current score.
+  Note that the only way to use these points is to add them to the chat format. When using a chat formatting plugin such as EssentialsChat, `{SKYWARS.USERPOINTS}` will be replaced with the user's current score. The regex is also case-insensitive, so `{skywars.userpoints}` should also work.
 
 ##### `win-point-diff`
 * default: `7`
