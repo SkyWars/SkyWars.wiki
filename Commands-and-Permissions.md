@@ -10,9 +10,9 @@
 | **/sw** **version**   | skywars.version    | Displays information about this plugin               |
 | **/sw** **status**    | skywars.status     | Displays information on the current status           |
 | **/sw** **cancel**    | skywars.cancel     | Force stops a currently running game of the given ID |
-| **/sw** **cfgdebug**  | skywars.cfgdebug   | Displays debug information to the issuer.            |
+| **/sw** **report**    | skywars.report     | Generates and submits a report.                      |
 
-* Note: When used as `/sw cfgdebug -p`, the command automatically pastes the output to gist.github.com and gives you the url. 
+* Note: /sw report will submit Server Software, Server Version, plugin information and all configuration information to gist.github.com, then give you a URL link to the data. This is usually useful for debug information.
 
 ### Setup
 Note that these are command details. For guide on setting up using commands, go to [Command based setup](https://github.com/daboross/SkyWars/wiki/Command-based-setup).
@@ -37,5 +37,5 @@ Note that these are command details. For guide on setting up using commands, go 
 | skywars.setlobby  | OP Only           |
 | skywars.setportal | OP Only           |
 | skywars.cancel    | OP Only           |
-| skywars.cfgdebug  | OP Only           |
+| skywars.report    | OP Only           |
 | skywars.setup     | OP Only           |
