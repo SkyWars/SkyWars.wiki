@@ -3,7 +3,7 @@
 A few guidelines:
 * Include a detailed description of the feature requested.
 * Include why the feature would be a good thing to have.
-* Do _not_ group multiple feature requests together.
+* Do **not** group multiple feature requests together.
   If you have two ideas, make two tickets. Don't put them both into one.
 
 
@@ -13,7 +13,7 @@ A few guidelines:
 * Include a detailed description of what is happening.
   Search your server.log file for errors, and include those.
 * For everything you take out of the server.log file, please put it into a [hastebin](http://hasteb.in) and copy the link here. Also include 10 lines above and below the error/output you are capturing.
-* Include the output of the `/sw cfgdebug -p` command in the ticket. This gives information on your configuration.
+* Include the output of the **/sw cfgdebug -p** comman in the ticket. This gives information on your configuration. If you are using version 1.3.2 or above, please use **/sw report** instead of **/sw cfgdebug -p**
 
 ## Actually submitting
 
