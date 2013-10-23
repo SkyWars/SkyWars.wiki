@@ -1,5 +1,7 @@
 ### Main config - main-config.yml
 This file is located at `plugins/SkyWars/main-config.yml`.
+
+```
 ## This is the configuration version. Unless you really want to mess up your
 ## configuration, you should not change this.
 config-version: 1
@@ -74,3 +76,4 @@ command-whitelist:
   - /skywars
   - /sw
   - /me
+```
