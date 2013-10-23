@@ -14,28 +14,21 @@
  * 1.5.2 servers should download SkyWars-1.5.2.jar
 * Put the downloaded jar in your plugins/ directory.
 * Restart your server. SkyWars will automatically create 2 new worlds. SkyWarsBaseWorld and SkyWarsArenaWorld.
-* Go to where you want the lobby to be and use `/sw setlobby`. The lobby must be set in order for games to be started.
-Those are the steps for basic configuration.
+* Go to where you want the lobby to be and use `/sw setlobby`.
 
 ### Useful links
 * [Commands and Permissions](https://github.com/daboross/SkyWars/wiki/Commands-and-Permissions)
 * [Worlds](https://github.com/daboross/SkyWars/wiki/Worlds)
 * [Common issues](https://github.com/daboross/SkyWars/wiki/Common-Issues)
+* [Setting up a new arena](https://github.com/daboross/SkyWars/wiki/Setting-up-a-new-arena)
 * [Portuguese Tutorial - Ligação para tutorial AbsintoJ feito](http://www.youtube.com/watch?v=hYTq39Iomz0)
-* [Source code](https://github.com/daboross/SkyWars)
+* [Github](https://github.com/daboross/SkyWars)
 * [MCStats Statistics](http://mcstats.org/plugin/SkyWars)
 * [Dev builds - CI Server](http://ci.aemservers.net/job/SkyWars)
-
-### Plugin Metrics / Statistics
-<center>![- plugin metrics image would be here -](http://api.mcstats.org/signature/SkyWars.png)</center>
-
-### Drawbacks
-Players will loose all items in their inventories when the game starts.
-
-Requires Java version 7. Will __not__ work with java 6.
 
 ### Bugs, Features, and Questions
 We use the github issue tracker for all bugs, features, and questions.
 See [submitting a ticket](https://github.com/daboross/SkyWars/wiki/Submitting-a-ticket)
 
-### Full credit for the default map, Skyblock Warriors, goes to [SwipeShot](http://www.youtube.com/user/SwipeShot).
+### Map credit
+Full credit for the default map, Skyblock Warriors, goes to [SwipeShot](http://www.youtube.com/user/SwipeShot).
