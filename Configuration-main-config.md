@@ -1,79 +1,76 @@
 ### Main config - main-config.yml
 This file is located at `plugins/SkyWars/main-config.yml`.
+## This is the configuration version. Unless you really want to mess up your
+## configuration, you should not change this.
+config-version: 1
 
-#### `config-version`
-* default: `1`
-* description: This value should _not_ be changed. It is used to keep track of configuration version.
+## Whether or not to enable debug mode. Currently there are minimal debug calls,
+## but in the future more may be added. There is no need to enable this unless
+## you are asked to by SkyWars support (daboross).
+debug: true
 
-#### `debug`
-* default: `false`
-* possible values: `true`, `false`
-* description: This enables various debugging in SkyWars. It hasn't been used much yet, but will be in future.
+## This represents the order that the arenas are started in. Whenever enough
+## people join the queue, a new arena is chosen either at RANDOM, or ORDERED.
+## Setting this value to RANDOM will make a random arena be chosen from
+## enabled-arenas when a new game starts. Setting it to ORDERED will make each
+## enabled arena be started in sequence.
+arena-order: RANDOM
 
-#### `arena-order`
-* default: `RANDOM`
-* possible values: `ORDERED`, `RANDOM`
-* description: This is the order at which arenas are chosen. In the `RANDOM` order, when a new game starts a random arena is chosen from the enabled arenas. In the `ORDERED` order, the arenas are chosen in the order they are listed in under `enabled-arenas:`
+## This is the string that will prefix all SkyWars messages sent to players.
+message-prefix: '&8[&cSkyWars&8]&a '
 
-#### `message-prefix`
-* default: `'&8[&cSkyWars&8]#B '`
-* possible values: Any string, as long as it is surrounded by `''`.
-* description: This is the prefix displayed before all SkyWars messages. The actual messages are defined for each arena, but this prefix is displayed before them.
+## Whether or not to save inventories of players who are joining SkyWars games.
+## When this is false, each player's inventory will be wiped when the join a
+## game and when the leave a game. When this is true the inventory is stored
+## in memory and then wiped when the join a game, then restored when they leave.
+## Note that if the server crashes when games are running, or SkyWars is
+## forcefully stopped, the inventories of the players in any game running at
+## that time will not be recoverable.
+save-inventory: true
 
-#### `save-inventory`
-* default: `true`
-* possible values: `true`, `false`
-* description: Enabling this enables saving of inventory and restoring when the game is over. When `false`, SkyWars will clear the inventories of all players in each game on start and finish.
-  
-  Note that if the server crashes or is force shut down in the middle of a game without disabling SkyWars, SkyWars will _not_ restore the inventories of the players that were in the game when you start the server back up again.
+## A list of enabled arenas. Each of the items in this list corresponds to a
+## file in the arenas/ folder. When SkyWars loads, it will take each item in
+## this list, look for a file in the arenas/ folder who's name is this followed
+## by '.yml', then load it into the enabled arenas list.
+enabled-arenas:
+- skyblock-warriors
 
-#### `enabled-arenas`
-* default: ```
-- skyblock-warriors```
-* possible values: Any list of arenas. For each value entered into this list there must be a file `plugins/SkyWars/arenas/<name>.yml`, where `<name>` is the value in the enabled-arenas list.
-  
-  This list contains all enabled arenas, and each new game will have one of the arenas, order is determined by `arena-order`.
+## Sub section for point storage
+points:
 
-#### `points`
+  ## Whether to enable point storage or not. If point storage is not enabled,
+  ## none of the following settings will take effect
+  enable-points: true
 
-##### `enable-points`
-* default: `true`
-* possible values: `true`, `false`
-* description: Whether to enable keeping track of points or not. Points will be stored in the `plugins/SkyWars/score.json` file if enabled.
-  
-  Note that the only way to use these points is to add them to the chat format. When using a chat formatting plugin such as EssentialsChat, `{SKYWARS.USERPOINTS}` will be replaced with the user's current score. The regex is also case-insensitive, so `{skywars.userpoints}` should also work.
+  ## The amount of points to add to a player's score when they win a game.
+  win-point-diff: 7
 
-##### `win-point-diff`
-* default: `7`
-* possible values: Any positive or negative number. Must be an integer (can't be something like `1.1`).
-* description: This is the amount of points added to someone's score when they win a game.
+  ## The amount of points to add to a player's score when they die in a game.
+  death-point-diff: -2
 
-##### `death-point-diff`
-* default: `-2`
-* possible values: Any positive or negative number. Must be an integer (can't be something like `1.1`).
-* description: This is the amount of points added to someone's score when they die in an arena.
+  ## The amount of points to add to a player's score when they kill someone in
+  ## a game.
+  kill-point-diff: 1
 
-##### `kill-point-diff`
-* default: `1`
-* possible values: Any positive or negative number. Must be an integer (can't be something like `1.1`).
-* description: This is the amount of points added to someone's score when they kill someone else inside an arena.
+## The distance apart arenas will be in the SkyWarsArenaWorld. If you have
+## created bigger arenas, such as ones that are bigger than 100 blocks, you may
+## want to increase this value. Note that this is the distance from the minimum
+## corner of one arena to the minimum corner of the next.
+arena-distance-apart: 200
 
-#### `command-whitelist`
+## Sub section for command whitelist
+command-whitelist:
 
-##### `whitelist-enabled`
-* default: `true`
-* possible values: true or false
-* description: Whether or not to filter commands when players are in a SkyWars game.
+  ## Whether or not to filter commands that are run inside sky games.
+  whitelist-enabled: true
 
-##### `treated-as-blacklist`
-* default: `false`
-* possible values: true or false
-* description: Whether or not to treat the whitelist as a blacklist. If this is true, then all commands in the 'whitelist' will be blocked, and all other commands will be allowed.
-
-##### `whitelist`
-* default:
-  ```- /skywars
+  ## Whether to treat the whitelist as a 'blacklist'. If this is true, then all
+  ## commands will be allowed in sky games *except* for ones that are in this list.
+  ## If this is false, then only the commands in this list will be allowed, and
+  ## all other ones will be blocked in sky games.
+  treated-as-blacklist: false
+  ## List of commands to allow / block in sky games.
+  whitelist:
+  - /skywars
   - /sw
-  - /me```
-* possible values: Any list of commands
-* description: This gives a list of commands that will be allowed during the game. If treat-as-blacklist is true, then these commands will be blocked. Otherwise all commands other than these will be blocked.
+  - /me
