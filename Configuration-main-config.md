@@ -2,13 +2,10 @@
 This file is located at `plugins/SkyWars/main-config.yml`.
 
 ```
-## This is the configuration version. Unless you really want to mess up your
-## configuration, you should not change this.
+## This is the configuration version. Unless you really want to mess up your configuration, you should not change this.
 config-version: 1
 
-## Whether or not to enable debug mode. Currently there are minimal debug calls,
-## but in the future more may be added. There is no need to enable this unless
-## you are asked to by SkyWars support (daboross).
+## Whether or not to enable debug mode. Currently there are minimal debug calls, but in the future more may be added. There is no need to enable this unless you are asked to by SkyWars support (daboross).
 debug: true
 
 ## This represents the order that the arenas are started in. Whenever enough
