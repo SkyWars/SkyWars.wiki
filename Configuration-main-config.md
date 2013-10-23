@@ -1,7 +1,3 @@
-### Main config - main-config.yml
-This file is located at `plugins/SkyWars/main-config.yml`.
-
-```
 ## This is the configuration version. Unless you really want to mess up your
 ## configuration, you should not change this.
 config-version: 1
@@ -40,18 +36,18 @@ enabled-arenas:
 ## Sub section for point storage
 points:
 
-  ## Whether to enable point storage or not. If point storage is not enabled,
-  ## none of the following settings will take effect
+# ## Whether to enable point storage or not. If point storage is not enabled,
+# ## none of the following settings will take effect
   enable-points: true
 
-  ## The amount of points to add to a player's score when they win a game.
+# ## The amount of points to add to a player's score when they win a game.
   win-point-diff: 7
 
-  ## The amount of points to add to a player's score when they die in a game.
+# ## The amount of points to add to a player's score when they die in a game.
   death-point-diff: -2
 
-  ## The amount of points to add to a player's score when they kill someone in
-  ## a game.
+# ## The amount of points to add to a player's score when they kill someone in
+# ## a game.
   kill-point-diff: 1
 
 ## The distance apart arenas will be in the SkyWarsArenaWorld. If you have
@@ -63,17 +59,16 @@ arena-distance-apart: 200
 ## Sub section for command whitelist
 command-whitelist:
 
-  ## Whether or not to filter commands that are run inside sky games.
+# ## Whether or not to filter commands that are run inside sky games.
   whitelist-enabled: true
 
-  ## Whether to treat the whitelist as a 'blacklist'. If this is true, then all
-  ## commands will be allowed in sky games *except* for ones that are in this list.
-  ## If this is false, then only the commands in this list will be allowed, and
-  ## all other ones will be blocked in sky games.
+# ## Whether to treat the whitelist as a 'blacklist'. If this is true, then all
+# ## commands will be allowed in sky games *except* for ones that are in this list.
+# ## If this is false, then only the commands in this list will be allowed, and
+# ## all other ones will be blocked in sky games.
   treated-as-blacklist: false
-  ## List of commands to allow / block in sky games.
+# ## List of commands to allow / block in sky games.
   whitelist:
   - /skywars
   - /sw
   - /me
-```
