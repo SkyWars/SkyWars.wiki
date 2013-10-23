@@ -2,43 +2,41 @@
 This file is located at `plugins/SkyWars/main-config.yml`.
 
 ```
-## This is the configuration version. Unless you really want to mess up your configuration, you should not change this.
+## This is the configuration version.  Unless you really want to mess up your configuration, you should not
+## change this.
 config-version: 1
 
-## Whether or not to enable debug mode. Currently there are minimal debug calls, but in the future more may be added. There is no need to enable this unless you are asked to by SkyWars support (daboross).
+## Whether or not to enable debug mode.  Currently there are minimal debug calls, but in the future more may be
+## added.  There is no need to enable this unless you are asked to by SkyWars support (daboross).
 debug: true
 
-## This represents the order that the arenas are started in. Whenever enough
-## people join the queue, a new arena is chosen either at RANDOM, or ORDERED.
-## Setting this value to RANDOM will make a random arena be chosen from
-## enabled-arenas when a new game starts. Setting it to ORDERED will make each
-## enabled arena be started in sequence.
+## This represents the order that the arenas are started in.  Whenever enough people join the queue, a new arena
+## is chosen either at RANDOM, or ORDERED.  Setting this value to RANDOM will make a random arena be chosen from
+## enabled-arenas when a new game starts.  Setting it to ORDERED will make each enabled arena be started in
+## the order they are listed in under enabled-arenas.
 arena-order: RANDOM
 
 ## This is the string that will prefix all SkyWars messages sent to players.
 message-prefix: '&8[&cSkyWars&8]&a '
 
-## Whether or not to save inventories of players who are joining SkyWars games.
-## When this is false, each player's inventory will be wiped when the join a
-## game and when the leave a game. When this is true the inventory is stored
-## in memory and then wiped when the join a game, then restored when they leave.
-## Note that if the server crashes when games are running, or SkyWars is
-## forcefully stopped, the inventories of the players in any game running at
-## that time will not be recoverable.
+## Whether or not to save inventories of players who are joining SkyWars games.  When this is false, each
+## player's inventory will be wiped when the join a game and when the leave a game.  When this is true the
+## inventory is stored in memory and then wiped when the join a game, then restored when they leave.
+## **Note that if the server crashes when games are running, or SkyWars is forcefully stopped, the inventories
+## of the players in any game running at that time will not be recoverable.
 save-inventory: true
 
-## A list of enabled arenas. Each of the items in this list corresponds to a
-## file in the arenas/ folder. When SkyWars loads, it will take each item in
-## this list, look for a file in the arenas/ folder who's name is this followed
-## by '.yml', then load it into the enabled arenas list.
+## A list of enabled arenas. Each of the items in this list corresponds to a file in the arenas/ folder.
+## When SkyWars loads, it will take each item in this list, look for a file in the arenas/ folder who's name is
+## this followed by '.yml', then load it into the enabled arenas list.
 enabled-arenas:
 - skyblock-warriors
 
 ## Sub section for point storage
 points:
 
-# ## Whether to enable point storage or not. If point storage is not enabled,
-# ## none of the following settings will take effect
+# ## Whether to enable point storage or not. If point storage is not enabled, none of the following settings
+# ## will take effect
   enable-points: true
 
 # ## The amount of points to add to a player's score when they win a game.
