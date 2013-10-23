@@ -24,8 +24,8 @@ Note that these are command details. For guide on setting up using commands, go 
 | **/sws** **setpos1**  | skywars.setup      | Sets the first position for where to copy the arena from. This sets the first corner to your current eye position, and represents one corner of a 3d cube.
 | **/sws** **setpos2**  | skywars.setup      | Sets the second position for where to copy the arena from. This sets the second corner to your current eye position, and represents the other corner of a 3d cube. The two corners should generally be oposite from eachother. |
 | **/sws** **addspawn** | skywars.setup      | Adds a spawn position to the arena at your current location. The returned position is _relative to the minimum corner of the cube_. It is _not_ the absolute coordinant. After you have added a spawn position to the arena you _cannot_ change the pos1 or pos2.    |
-| **/sws** **save** `-p`| skywars.setup      | Saves the configuration to file under the name you started with. This will create a `<name>.yml` file in the `plugins/SkyWars/arenas` folder. To enable the arena you should add the name to `enabled-arenas:` in the `main-config.yml`. |
-
+| **/sws** **save** | skywars.setup      | Saves the configuration to file under the name you started with. |
+* Note: The /sws command descriptions are brief. If you want a guide on how to use them, check out https://github.com/daboross/SkyWars/wiki/Setting-up-a-new-arena.
 ### Permissions
 | Permission        | Defaults to       |
 | :---------------- | :---------------- |
