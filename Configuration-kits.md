@@ -6,6 +6,8 @@ This file is located at `plugins/SkyWars/kits.yml`.
 #
 # Kit configuration
 #
+# For documentation, please visit
+# https://github.com/SkyWars/SkyWars/wiki/Configuration-kits
 # #########
 
 my-first-kit:
@@ -14,7 +16,8 @@ my-first-kit:
   cost: 20
   items:
     # You can list any number of items here.
-    # Each item has a type:, an optional amount:.
+    # Each item has a type:. It also may optionally have an enchantments:
+    # and amount:
     # The type is a material name. You can get a list of these here:
     # http://tiny.cc/BukkitMaterial
     - {type: ARROW, amount: 22}
@@ -25,7 +28,9 @@ my-first-kit:
   helmet: {type: DIAMOND_HELMET}
   chestplate: {type: DIAMOND_CHESTPLATE}
   leggings: {type: DIAMOND_LEGGINGS}
-  boots: {type: DIAMOND_BOOTS}
+  # Every item may have an enchantments:. This contains a bunch of enchantments
+  # for the item.
+  boots: {type: DIAMOND_BOOTS, enchantments: {PROTECTION_FIRE: 2, PROTECTION_FALL: 1}}
 donator-kit:
   # You can define a permission, a cost, or both for a kit.
   # When you define a permission, the kit is only shown to people with that
@@ -39,5 +44,4 @@ costly-donator-kit:
   permission: myserver.donator.kit2
   cost: 200
   boots: {type: DIAMOND_BOOTS}
-  
 ```
