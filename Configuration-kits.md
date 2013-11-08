@@ -6,8 +6,6 @@ This file is located at `plugins/SkyWars/kits.yml`.
 #
 # Kit configuration
 #
-# For documentation, please visit
-# https://github.com/daboross/SkyWars/wiki/Configuration-main-config
 # #########
 
 my-first-kit:
