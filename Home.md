@@ -25,8 +25,8 @@
 * [Portuguese Tutorial - Liga����o para tutorial AbsintoJ feito](http://www.youtube.com/watch?v=hYTq39Iomz0)
 * [GitHub](https://github.com/SkyWars/SkyWars)
 * [MCStats Statistics](http://mcstats.org/plugin/SkyWars)
-* [Dev builds - CI Server](http://ci.nlmc.pw/project.html?guest=1&projectId=SkyWars)
-* [Download latest dev build](http://ci.nlmc.pw/guestAuth/repository/download/SkyWars_SkyWars_MainBuild/.lastSuccessful/SkyWars.jar)
+* [Development builds - CI Server](http://ci.nlmc.pw/project.html?guest=1&projectId=SkyWarsParent)
+* [Download latest snapshot](http://ci.nlmc.pw/guestAuth/repository/download/SkyWarsParent_SkyWars_MainBuild/.lastSuccessful/SkyWars.jar)
 
 ### Bugs, Features, and Questions
 We use the github issue tracker for all bugs, features, and questions.
