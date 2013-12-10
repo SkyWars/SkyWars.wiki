@@ -9,9 +9,8 @@
 
 ### Basic Installation
 * Make sure your server is running Java 7. SkyWars **will not work** with Java 6.
-* Download the correct SkyWars jar file for your server version.
- * 1.6.4 servers should download SkyWars.jar
- * 1.5.2 servers should download SkyWars-1.5.2.jar
+* Download SkyWars.jar.
+ * As of 1.3.3, SkyWars.jar is compatible with both 1.5.2, 1.6.2 and 1.6.4.
 * Put the downloaded jar in your plugins/ directory.
 * Restart your server. SkyWars will automatically create 2 new worlds. SkyWarsBaseWorld and SkyWarsArenaWorld.
 * Go to where you want the lobby to be and use `/sw setlobby`.
