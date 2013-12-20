@@ -11,6 +11,7 @@
 | **/sw** **status**    | skywars.status     | Displays information on the current status           |
 | **/sw** **cancel**    | skywars.cancel     | Force stops a currently running game of the given ID |
 | **/sw** **report**    | skywars.report     | Generates and submits a report.                      |
+| **/sw** **forcestart**| skywars.forcestart | Force starts a game with the people in the queue.    |
 
 * Note: /sw report will submit Server Software, Server Version, plugin information and all configuration information to gist.github.com, then give you a URL link to the data. This is usually useful for debug information.
 
@@ -40,3 +41,4 @@ Note that these are command details. For guide on setting up using commands, go 
 | skywars.cancel    | OP Only           |
 | skywars.report    | OP Only           |
 | skywars.setup     | OP Only           |
+| skywars.forcestart| OP Obnly          |
