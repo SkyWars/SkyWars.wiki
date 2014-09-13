@@ -1,3 +1,5 @@
+Note: This page is archived. Please visit https://dabo.guru/projects/skywars/commands-and-permissions instead.
+
 ### Main
 | Command               | Permission         | Description                                          |
 | :-------------------- | :----------------  | :--------------------------------------------------- |
