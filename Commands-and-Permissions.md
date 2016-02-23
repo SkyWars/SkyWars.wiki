@@ -1,12 +1,12 @@
-Note: This page is archived. Please visit https://dabo.guru/projects/skywars/commands-and-permissions instead.
+Note: This page may not be completely up to date. Please visit https://dabo.guru/projects/skywars/commands-and-permissions instead.
 
-### Main
+### Main Commands
 | Command               | Permission         | Description                                          |
 | :-------------------- | :----------------  | :--------------------------------------------------- |
 | **/sw**               | N/A                | Lists all available SkyWars commands                 |
 | **/sw** **join**      | skywars.join       | Joins the queue for the next game                    |
 | **/sw** **leave**     | skywars.leave      | Removes you from the queue and any arenas you are in |
-| **/sw** **lobby**     | skywars.lobby      | Teleports you to the lobby location                  | 
+| **/sw** **lobby**     | skywars.lobby      | Teleports you to the lobby location                  |
 | **/sw** **setlobby**  | skywars.setlobby   | Sets the lobby location                              |
 | **/sw** **setportal** | skywars.setportal  | Sets a new portal at your current location           |
 | **/sw** **version**   | skywars.version    | Displays information about this plugin               |
@@ -16,11 +16,9 @@ Note: This page is archived. Please visit https://dabo.guru/projects/skywars/com
 | **/sw** **forcestart**| skywars.forcestart | Force starts a game with the people in the queue.    |
 | **/sw** **kit**       | skywars.kit        | Lists kits, and lets you choose one                  |
 
-* Note: /sw report will submit Server Software, Server Version, plugin information and all configuration information to gist.github.com, then give you a URL link to the data. This is usually useful for debug information.
+* Note: /sw report will submit Server Software, Server Version, plugin information and all configuration information to gist.github.com, then give you a URL link to the data. This is useful when debugging.
 
-### Setup
-Note that these are command details. For guide on setting up using commands, go to [Command based setup](https://github.com/daboross/SkyWars/wiki/Command-based-setup).
-
+### Setup Commands
 | Command               | Permission         | Description                                          |
 | :-------------------- | :----------------  | :--------------------------------------------------- |
 | **/sws**              | skywars.setup      | Lists all available SkyWars setup commands that you can use currently |
@@ -28,8 +26,9 @@ Note that these are command details. For guide on setting up using commands, go 
 | **/sws** **setpos1**  | skywars.setup      | Sets the first position for where to copy the arena from. |
 | **/sws** **setpos2**  | skywars.setup      | Sets the position opposite from the first position to copy the arena from. |
 | **/sws** **addspawn** | skywars.setup      | Adds a spawn position to the arena at your current location. |
-| **/sws** **save** | skywars.setup      | Saves the configuration to file under the name you started with. |
-* Note: The /sws command descriptions are brief. If you want a guide on how to use them, check out [Setting up a new arena](https://github.com/daboross/SkyWars/wiki/Setting-up-a-new-arena).
+| **/sws** **save**     | skywars.setup      | Saves the configuration to file under the name you started with. |
+
+* Note: The /sws command descriptions are brief. If you want a guide on how to use them, check out [Setting up a new arena](https://dabo.guru/projects/skywars/creating-an-arena).
 
 ### Permissions
 | Permission        | Defaults to       |
@@ -45,4 +44,4 @@ Note that these are command details. For guide on setting up using commands, go 
 | skywars.cancel    | OP Only           |
 | skywars.report    | OP Only           |
 | skywars.setup     | OP Only           |
-| skywars.forcestart| OP Obnly          |
+| skywars.forcestart| OP Only           |
