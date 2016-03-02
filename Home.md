@@ -1,4 +1,4 @@
-### Update warning for 2.1.0
+### SkyWars 2.1.0 Update Info!
 
 SkyWars is back! The first publicly released SkyWars plugin is now receiving intermittent updates, and has full support for Spigot's Minecraft 1.9 build!
 
