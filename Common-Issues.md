@@ -1,42 +1,30 @@
-Troubleshooting
-===============
+FAQ
+===
 
-### Players can't break blocks in the arena!
-Try setting 'spawn-protection' in server.properties to 0.
-If this solves your problem, then great! If it doesn't continue on to 1).
+### Why does SkyWars create new worlds?
 
+SkyWars v2.1.0 will create one world: SkyWarsArenaWorld. SkyWars uses this world to run games, and all players playing games will be located in this world. SkyWars will automatically delete this world when the server is shutdown.
 
-1. Try starting the server with no plugins besides SkyWars.  This is easily done by moving all of the plugin jar files
-   outside of the plugins/ folder. If removing all of the plugins works, continue on to step 2.
+SkyWars pre-2.1.0 will also create another world: SkyWarsBaseWorld. This world was used in SkyWars versions pre-2.1.0 to store the arena template. This world is no longer used at all by SkyWars v2.1.0+.
 
-- If that doesn't work, then [submit a ticket](https://dabo.guru/projects/skywars/submitting-a-ticket).
+If you are using SkyWars v2.1.0 or later, and you haven't made any changes to the default arenas or added any custom arenas in SkyWarsBaseWorld, feel free to delete it!
 
-2. If removing all plugins works, you can use a [binary search](https://en.wikipedia.org/wiki/Binary_search_algorithm)
-   method to find which plugin is causing the problem. This basically means putting back half the plugins, start the
-   server and see if it works. If it does work than put in half of the remaining plugins, if it doesn't work remove half
-   of the plugins you put in. Repeat this process until you narrow it down to one plugin that removing will stop the
-   issue, and adding will reproduce the issue.
+### Help! Players can't break blocks in the arena!
 
-   Once you find which plugin is causing the issue, go ask the plugin author if the plugin could be stopping people from
-   breaking blocks - and how to keep it from doing that. Perhaps there is a permission that you forgot to give them?
-   Anyways, the issue is now on that plugin, not part of SkyWars. While we can try to help you, it is ultimately that
-   plugin's author's job.
+Try setting 'spawn-protection' in server.properties to 0 and restarting the server (completely restart, not reload).
 
-### UnsupportedClassVersionError unsupported major.minor version ...
+If that doesn't work, please submit a ticket below for additional help!
 
-If you have such an error when starting up the server, it likely means you need java 7, and do not have it.
+### Help! UnsupportedClassVersionError unsupported major.minor version ...
 
-If you are hosting on a host that gives you no control over your server besides Multicraft, there is not much you can do
-except for bug them to update.
+You need Java 7 to run SkyWars. Please update your server's Java version.
 
-If you are home hosting / hosting on a vps/dedi you should update your java version to java 7.
+If you already think you have Java 7, try looking through installed programs and uninstalling Java 6. If Java 6 and Java 7 are both installed, the server might use Java 6, which will cause problems.
 
-If you already think you have java 7, try looking through installed programs (control panel on windows or aptitude on
-debian-based systems) and see if java 6 is installed. Java 6 sometimes overrides java 7 if it is installed.
+If that doesn't work, please submit a ticket below for additional help!
 
-### The plugin doesn't work / other errors
+### Other questions/errors/bugs/requests!
 
-You might have found an error in SkyWars!
+If your question isn't answered above, ask it below! You'll need to create a GitHub account to submit a ticket (very fast process), or you can email me directly at daboross@daboross.net.
 
-[Submit a ticket](https://dabo.guru/projects/skywars/submitting-a-ticket) with your issue.
-Explain what is happening, and include any errors that show in console.
+[Submit a ticket](https://dabo.guru/projects/skywars/submitting-a-ticket).
