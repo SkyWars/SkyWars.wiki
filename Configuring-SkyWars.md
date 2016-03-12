@@ -1,11 +1,8 @@
 This is documentation for configuring `plugins/SkyWars/main-config.yml`.
 
-For documentation on configuring a file in the `arenas/` directory, see https://dabo.guru/projects/skywars/configuring-arenas.
+To create a new kit, go to https://github.com/SkyWars/SkyWars/wiki/Creating-a-new-Kit.
 
-For documentation on configuring `arena-parent.yml`, see https://dabo.guru/projects/skywars/configuring-parent.
-
-For documentation on configuring `kits.yml`, see https://dabo.guru/projects/skywars/configuring-kits.
-
+To create a new arena, go to https://github.com/SkyWars/SkyWars/wiki/Creating-a-new-Arena.
 
 ```yaml
 # This is the configuration version. Unless you really want to mess up your
@@ -13,9 +10,8 @@ For documentation on configuring `kits.yml`, see https://dabo.guru/projects/skyw
 config-version: 2
 
 # Whether or not to enable debug mode. In debug mode, SkyWars will print a huge
-#  amount of information too the server console.
-# There is no need to enable this unless you are asked to by SkyWars support
-#  (daboross).
+#  amount of information to the server console.
+# There is no need to enable this unless you are asked to by support.
 debug: false
 
 # This represents the order that the arenas are started in. Whenever enough
@@ -25,7 +21,7 @@ debug: false
 # enabled arena be started in sequence.
 arena-order: RANDOM
 
-# This is the string that will prefix all SkyWars messages sent to players.
+# This is the string that will prefix all SkyWars announcements.
 message-prefix: '&8[&cSkyWars&8]&a '
 
 # Whether or not to save inventories of players who are joining SkyWars games.
@@ -60,6 +56,12 @@ save-position-gamemode-health: true
 enabled-arenas:
 - skyblock-warriors
 - water-warriors
+
+# A list of minecraft gamerules to set in the world where arenas are run. By default,
+# only 'doDaylightCycle' is set - this stops day and night from changing in the arena
+# world.
+skywars-arena-gamerules:
+  doDaylightCycle: 'false'
 
 # Locale to use for all player messages. Currently available locales:
 # cz, de, dk, en, es, fr, nl, pl, pt and ru.

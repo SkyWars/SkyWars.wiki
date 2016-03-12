@@ -1,6 +1,6 @@
 ### SkyWars is back!
 
-SkyWars is back! The first publicly released SkyWars plugin is now receiving intermittent updates, and has full support for Minecraft 1.9
+SkyWars is back! The first publicly released SkyWars plugin is now receiving intermittent updates, and has full support for Minecraft 1.9.
 
 All version of SkyWars 2.1.0 use a new arena backend, which comes with faster arena creation, and no longer requires SkyWarsBaseWorld.
 
@@ -31,14 +31,14 @@ If you use SkyWars, or plan on using SkyWars, please [vote](https://strawpoll.me
 * SkyWars is now functional with the two default arenas!
 
 #### Documentation
-* [Commands and Permissions](https://dabo.guru/projects/skywars/commands-and-permissions)
-* [Configuring SkyWars](https://dabo.guru/projects/skywars/configuring-skywars)
-* [SkyWars Score System](https://dabo.guru/projects/skywars/score)
-* [FAQ / Troubleshooting](https://dabo.guru/projects/skywars/faq)
+* [Commands and Permissions](https://github.com/SkyWars/SkyWars/wiki/Commands-and-Permissions)
+* [Configuring SkyWars](https://github.com/SkyWars/SkyWars/wiki/Configuring-Skywars)
+* [SkyWars Score System](https://github.com/SkyWars/SkyWars/wiki/SkyWars-Score-System)
+* [FAQ / Troubleshooting](This has been moved to [FAQ](https://github.com/SkyWars/SkyWars/wiki/FAQ))
 
 #### Customization
-* [Creating a new Kit](https://dabo.guru/projects/skywars/creating-a-new-kit)
-* [Creating a new Arena](https://dabo.guru/projects/skywars/creating-an-arena)
+* [Creating a new Kit](https://github.com/SkyWars/SkyWars/wiki/Creating-a-new-Kit)
+* [Creating a new Arena](https://github.com/SkyWars/SkyWars/wiki/Creating-a-new-Arena)
 
 #### Download Releases
 * [BukkitDev/SkyWars](http://dev.bukkit.org/bukkit-plugins/skywars/)

@@ -1,6 +1,3 @@
-Submitting a ticket
-===================
-
 ## Feature requests
 
 A few guidelines:

@@ -27,10 +27,11 @@
 | **/sws** **addspawn** | skywars.setup      | Adds a spawn position to the arena at your current location. |
 | **/sws** **save**     | skywars.setup      | Saves the configuration to file under the name you started with. |
 | **/sws** **createkit**    | skywars.setup  | Creates a kit from your current inventory. |
+| **/sws** **update-arena** `<Name>` | skywars.setup | Updates an arena's "block cache". See Setting up a new arena for more information |
 
-For a full guide on using the setup commands, check out [Setting up a new arena](https://dabo.guru/projects/skywars/creating-an-arena).
+For a full guide on using the setup commands, check out [Setting up a new arena](https://github.com/SkyWars/SkyWars/wiki/Creating-a-new-Arena).
 
-For a full guide on **/sws createkit**, check out [Creating a new kit](https://dabo.guru/projects/skywars/creating-a-new-kit)
+For a full guide on **/sws createkit**, check out [Creating a new kit](https://github.com/SkyWars/SkyWars/wiki/Creating-a-new-Kit)
 
 
 ### Permissions
@@ -38,10 +39,11 @@ For a full guide on **/sws createkit**, check out [Creating a new kit](https://d
 | :---------------- | :---------------- |
 | skywars.join      | Everyone          |
 | skywars.leave     | Everyone          |
-| skywars.lobby     | Everyone          |
 | skywars.version   | Everyone          |
 | skywars.status    | Everyone          |
 | skywars.kit       | OP Only           |
+| skywars.lobby     | OP Only           |
+| skywars.testkit   | OP Only           |
 | skywars.setlobby  | OP Only           |
 | skywars.setportal | OP Only           |
 | skywars.cancel    | OP Only           |
