@@ -11,3 +11,5 @@
 [Creating a new Kit](https://github.com/SkyWars/SkyWars/wiki/Creating-a-new-Kit)
 
 [Creating a new Arena](https://github.com/SkyWars/SkyWars/wiki/Creating-a-new-Arena)
+
+[Adding chest randomization](https://github.com/SkyWars/SkyWars/wiki/Configuring-Chests)

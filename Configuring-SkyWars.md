@@ -4,6 +4,8 @@ To create a new kit, go to https://github.com/SkyWars/SkyWars/wiki/Creating-a-ne
 
 To create a new arena, go to https://github.com/SkyWars/SkyWars/wiki/Creating-a-new-Arena.
 
+To configure randomized chests, go to https://github.com/SkyWars/SkyWars/wiki/Configuring-Chests.
+
 ```yaml
 # This is the configuration version. Unless you really want to mess up your
 #  configuration, you should not change this.
