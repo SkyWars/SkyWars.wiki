@@ -50,6 +50,11 @@ save-experience: true
 # reset upon leaving a game.
 save-position-gamemode-health: true
 
+# Whether or not players should be immediately respawned after dying. If true, the death/respawn
+# screen is skipped and players are teleported immediately after dying. If false, players will
+# have the respawn screen shown as normal. When false, players will still be force respawned when
+# the game ends if they haven't clicked the respawn button by then.
+skip-respawn-screen: true
 
 # A list of enabled arenas. Each of the items in this list corresponds to a
 # file in the arenas/ folder. When SkyWars loads, it will take each item in
