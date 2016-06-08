@@ -13,3 +13,5 @@
 [Creating a new Arena](https://github.com/SkyWars/SkyWars/wiki/Creating-a-new-Arena)
 
 [Adding chest randomization](https://github.com/SkyWars/SkyWars/wiki/Configuring-Chests)
+
+[Join Signs & Portals](https://github.com/SkyWars/SkyWars/wiki/Signs-and-Portals)

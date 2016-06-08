@@ -34,7 +34,9 @@ I haven't been completely active lately with updates, but I'll be adding things 
 * [Commands and Permissions](https://github.com/SkyWars/SkyWars/wiki/Commands-and-Permissions)
 * [Configuring SkyWars](https://github.com/SkyWars/SkyWars/wiki/Configuring-Skywars)
 * [SkyWars Score System](https://github.com/SkyWars/SkyWars/wiki/SkyWars-Score-System)
-* [FAQ / Troubleshooting](This has been moved to [FAQ](https://github.com/SkyWars/SkyWars/wiki/FAQ))
+* [FAQ / Troubleshooting](https://github.com/SkyWars/SkyWars/wiki/FAQ)
+* [Join Signs & Portals](https://github.com/SkyWars/SkyWars/wiki/Signs-and-Portals)
+
 
 #### Customization
 * [Creating a new Kit](https://github.com/SkyWars/SkyWars/wiki/Creating-a-new-Kit)
