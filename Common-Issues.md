@@ -1,1 +1,1 @@
-This has been moved to [FAQ](https://dabo.guru/projects/skywars/faq).
+Moved to https://dabo.guru/projects/skywars/faq.
